@@ -1,0 +1,54 @@
+# Project data and datasets
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Model files / checkpoints
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+
+# Logs & experiments
+logs/
+*.log
+runs/
+tensorboard/
+
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / credentials / env files
+.env
+*.pem
+*.key
+
+# Git LFS pointer files (if you want to stop LFS tracking)
+*.bin
+*.model
+
+# Misc
+coverage.xml
+htmlcov/
